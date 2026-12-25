@@ -188,7 +188,7 @@ SMODS.Attribute({
         'j_certificate', 'j_invisible', 'j_cartomancer', 'j_perkeo',
 
         'c_fool', 'c_high_priestess', 'c_emperor', 'c_judgement',
-        'c_familiar', 'c_grim', 'c_incantation', 'c_wraith', 'c_ankh','c_cryptid',
+        'c_familiar', 'c_grim', 'c_incantation', 'c_wraith', 'c_ankh','c_cryptid', 'c_soul',
 
         'b_anaglyph',
 
@@ -619,7 +619,7 @@ SMODS.Attribute({
     keys = {
         "j_abstract", "j_riff_raff", "j_baseball", "j_swashbuckler", 'j_invisible', 'j_gift',
 
-        'c_wheel_of_fortune', 'c_temperance', 'c_judgement', 'c_wraith', 'c_ectoplasm', 'c_ankh', 'c_hex',
+        'c_wheel_of_fortune', 'c_temperance', 'c_judgement', 'c_wraith', 'c_ectoplasm', 'c_ankh', 'c_hex', 'c_soul',
 
         'p_buffoon_normal_1', 'p_buffoon_normal_2', 'p_buffoon_jumbo_1', 'p_buffoon_mega_1',
 
@@ -647,7 +647,7 @@ SMODS.Attribute({
     keys = {
         'j_riff_raff', 'j_baseball',
 
-        'c_wraith',
+        'c_wraith', 'c_soul',
 
         'tag_uncommon', 'tag_rare', 'tag_top_up'
     }
@@ -887,6 +887,7 @@ SMODS.Attribute({
 
         'c_mercury', 'c_venus', 'c_earth', 'c_mars', 'c_jupiter', 'c_saturn',
         'c_uranus', 'c_neptune', 'c_pluto', 'c_planet_x', 'c_ceres', 'c_eris',
+        'c_black_hole',
 
         'tag_orbital',
 
