@@ -149,7 +149,10 @@ SMODS.Attribute({
 })
 
 SMODS.Attribute({
-    key = 'balance'
+    key = 'balance',
+    keys = {
+        'b_plasma',
+    }
 })
 
 SMODS.Attribute({
@@ -187,6 +190,8 @@ SMODS.Attribute({
         'c_fool', 'c_high_priestess', 'c_emperor', 'c_judgement',
         'c_familiar', 'c_grim', 'c_incantation', 'c_wraith', 'c_ankh','c_cryptid',
 
+        'b_anaglyph',
+
         'tag_uncommon', 'tag_rare', 'tag_double', 'tag_top_up',
 
         'Blue', 'Purple' -- seal
@@ -203,6 +208,8 @@ SMODS.Attribute({
         'c_star', 'c_moon', 'c_sun', 'c_world', 'c_sigil',
 
         'm_wild',
+
+        'b_checkered', 'b_erratic',
 
         'bl_club', 'bl_goad', 'bl_head', 'bl_window'
     }
@@ -226,6 +233,8 @@ SMODS.Attribute({
 
         'c_sun',
 
+        'b_checkered',
+
         'bl_head'
     }
 })
@@ -236,6 +245,8 @@ SMODS.Attribute({
         'j_wrathful_joker', 'j_smeared', 'j_arrowhead', 'j_blackboard',
 
         'c_world',
+
+        'b_checkered',
 
         'bl_goad'
     }
@@ -279,7 +290,9 @@ SMODS.Attribute({
         'j_mail', 'j_walkie_talkie', 'j_wee', 'j_idol', 'j_hit_the_road', 'j_baron',
         'j_shoot_the_moon', 'j_triboulet',
 
-        'c_strength', 'c_familiar', 'c_grim', 'c_incantation', 'c_ouija'
+        'c_strength', 'c_familiar', 'c_grim', 'c_incantation', 'c_ouija',
+
+        'b_erratic',
     }
 })
 
@@ -377,8 +390,6 @@ SMODS.Attribute({
     key = 'jack',
     keys = {
         'j_hit_the_road',
-
-        'c_familiar'
     }
 })
 
@@ -386,8 +397,6 @@ SMODS.Attribute({
     key = 'queen',
     keys = {
         'j_shoot_the_moon', 'j_triboulet',
-
-        'c_familiar'
     }
 })
 
@@ -395,8 +404,6 @@ SMODS.Attribute({
     key = 'king',
     keys = {
         'j_baron', 'j_triboulet',
-
-        'c_familiar'
     }
 })
 
@@ -408,6 +415,8 @@ SMODS.Attribute({
         'j_smiley', 'j_sock_and_buskin', 'j_caino',
 
         'c_familiar',
+
+        'b_abandoned',
 
         'bl_mark', 'bl_plant'
     }
@@ -447,6 +456,8 @@ SMODS.Attribute({
 
         'v_wasteful', 'v_recyclomancy', 'v_petroglyph',
 
+        'b_red',
+
         'tag_garbage',
 
         'bl_hook', 'bl_water',
@@ -466,6 +477,8 @@ SMODS.Attribute({
         'c_hermit', 'c_temperance', 'c_immolate',
 
         'v_clearance_sale', 'v_liquidation', 'v_reroll_surplus', 'v_reroll_glut', 'v_seed_money', 'v_money_tree',
+
+        'b_yellow', 'b_green',
 
         'm_gold', 'm_lucky',
 
@@ -514,6 +527,8 @@ SMODS.Attribute({
 
         'v_tarot_merchant', 'v_tarot_tycoon',
 
+        'b_magic',
+
         'p_arcana_normal_1', 'p_arcana_normal_2', 'p_arcana_normal_3', 'p_arcana_normal_4',
         'p_arcana_jumbo_1', 'p_arcana_jumbo_2', 'p_arcana_mega_1', 'p_arcana_mega_2',
 
@@ -544,6 +559,8 @@ SMODS.Attribute({
 
         'v_omen_globe',
 
+        'b_ghost',
+
         'p_spectral_normal_1', 'p_spectral_normal_2', 'p_spectral_jumbo_1', 'p_spectral_mega_1'
     }
 })
@@ -558,6 +575,8 @@ SMODS.Attribute({
         'c_fool', 'c_high_priestess', 'c_emperor',
 
         'v_tarot_merchant', 'v_tarot_tycoon', 'v_planet_merchant', 'v_planet_tycoon',
+
+        'b_magic', 'b_ghost',
 
         'p_arcana_normal_1', 'p_arcana_normal_2', 'p_arcana_normal_3', 'p_arcana_normal_4',
         'p_arcana_jumbo_1', 'p_arcana_jumbo_2', 'p_arcana_mega_1', 'p_arcana_mega_2',
@@ -574,6 +593,8 @@ SMODS.Attribute({
     alias = {'consumeable_slot'},
     keys = {
         'v_crystal_ball',
+
+        'b_nebula',
 
         'e_negative'
     }
@@ -614,6 +635,8 @@ SMODS.Attribute({
         "j_stencil",
 
         'v_antimatter',
+
+        'b_black', 'b_painted',
 
         'e_negative'
     }
@@ -656,6 +679,8 @@ SMODS.Attribute({
         "j_loyalty_card", "j_burglar", "j_troubadour", "j_dusk", "j_acrobat", "j_dna", "j_vagabond",
 
         'v_grabber', 'v_nacho_tong', 'v_hieroglyph',
+
+        'b_blue', 'b_black',
 
         'tag_handy',
         
@@ -722,6 +747,8 @@ SMODS.Attribute({
     keys = {
         'j_diet_cola',
 
+        'b_anaglyph',
+
         'tag_double'
     }
 })
@@ -743,6 +770,8 @@ SMODS.Attribute({
         'c_ouija', 'c_ectoplasm',
 
         'v_paint_brush', 'v_palette',
+
+        'b_painted',
 
         'tag_juggle',
 
@@ -869,6 +898,15 @@ SMODS.Attribute({
     key = 'ante',
     keys = {
         'v_hieroglyph', 'v_petroglyph'
+    }
+})
+
+SMODS.Attribute({
+    key = 'voucher',
+    keys = {
+        'b_magic', 'b_nebula', 'b_zodiac',
+
+        'tag_voucher',
     }
 })
 
